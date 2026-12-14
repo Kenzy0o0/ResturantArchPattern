@@ -1,0 +1,10 @@
+com\restaurant\orders\RestaurantPriceUnavailableException.class
+com\restaurant\orders\OrderExceptionHandler.class
+com\restaurant\orders\OrderService.class
+com\restaurant\orders\MenuItemNotFoundException.class
+com\restaurant\orders\OrderController.class
+com\restaurant\orders\OrderRepository.class
+com\restaurant\orders\RestaurantMenuClient.class
+com\restaurant\orders\HttpRestaurantMenuClient.class
+com\restaurant\orders\InMemoryOrderRepository.class
+com\restaurant\orders\OrdersApplication.class
